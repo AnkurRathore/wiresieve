@@ -13,3 +13,4 @@ fn main() {
         .build_and_generate(&out)
         .expect("Failed to compile and generate eBPF skeleton");
     println!("cargo:rerun-if-changed={SRC}");
+}
