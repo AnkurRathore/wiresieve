@@ -11,5 +11,13 @@ tls-parser = "0.12"
 dns-parser = "0.8"
 ssh-parser = "0.5"
 
+# Phase 2: Arrow, Parquet & MinIO/S3 Storage
+arrow = "53.0"
+parquet = "53.0"
+object_store = { version = "0.11", features = ["aws"] }
+crossbeam-channel = "0.5"
+sha2 = "0.10"
+tokio = { version = "1.0", features = ["full"] }
+
 [build-dependencies]
 libbpf-cargo = "0.24"
