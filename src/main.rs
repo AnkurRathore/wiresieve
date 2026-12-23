@@ -8,6 +8,7 @@ use std::time::Duration;
 use tls_parser::{
     TlsExtension, TlsMessage, TlsMessageHandshake, parse_tls_extensions, parse_tls_plaintext,
 };
+pub mod fingerprints;
 
 mod wiresieve {
     include!(concat!(env!("OUT_DIR"), "/wiresieve.skel.rs"));
